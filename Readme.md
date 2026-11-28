@@ -101,16 +101,18 @@ Configure environment variables in the relevant service `.env` files. Do not com
 
 Common configuration names used by the backend may include:
 
-- `PORT`
-- `MONGODB_URI`
-- `JWT_SECRET`
-- `RAZORPAY_KEY_ID`
-- `RAZORPAY_KEY_SECRET`
-- `AI_SERVICE_URL`
+PORT=5000
+MONGO_URI=mongodb+srv://santhisidhu2303_db_user:1234@cluster0.brnu1qg.mongodb.net/
+JWT_SECRET=replace_with_a_long_random_secret
+NODE_ENV=development
+
+RAZORPAY_KEY_ID=rzp_test_TzHrcNgrnxRfSr
+RAZORPAY_KEY_SECRET=0b21dzvqnAp76UqOXxbWwsai
+FRONTEND_URL=https://member-pass.vercel.app/
 
 ### Frontend environment
 
-- `VITE_API_URL`
+VITE_API_URL=https://memberpass.onrender.com/api 
 
 > Check the environment files and deployment configuration in your checkout for the exact variables required by the current version. Never publish secret values.
 
